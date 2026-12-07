@@ -70,8 +70,6 @@
 
 **信创国产化** —— GaussDB · 达梦 DM · Kingbase · GBase · 麒麟 OS · UOS · openEuler
 
-**语言** —— `Go` `Rust` `TypeScript` `Python` `Shell`
-
 ---
 
 ### 📦 精选项目
@@ -82,11 +80,11 @@
 
 #### [IMREPO — Image Registry Studio](https://github.com/LeavingRain/dbx-plugin-imrepo)
 
-在同一个工作台里浏览、管理与体检 OCI / Harbor 容器镜像仓库。基于 **OCI Distribution 标准**实现，一套代码兼容 Harbor、Docker Registry v2、Docker Hub、GHCR、ACR、TCR、ECR 等 **11 类仓库**与 **7 种认证方式**（含 AWS SigV4、阿里云 HMAC-SHA1、腾讯云 TC3 签名）。
+在同一个工作台里浏览、管理与体检容器镜像仓库。基于 **OCI Distribution 标准**实现，兼容 Harbor、Docker Registry v2、Docker Hub、GHCR、ACR、TCR、ECR 等 **11 类仓库**与 **7 种认证方式**。
 
 覆盖仓库导航、**镜像层逐层解析**、Tag 重命名与删除、**Trivy CVE 分级与阈值判定**、**孤立制品安全清理**、多架构镜像展示、仓库资产总览图表；并基于 **MCP 协议**把仓库操作开放给 AI 助手，写操作逐次确认。
 
-> ~19,000 行代码独立交付 · 5 套端到端测试（291 断言）· 六平台交叉编译 + CI 三平台验证 · 已上架 DBX 官方商店
+> 已上架 DBX 官方商店
 
 `Go` · `原生 JavaScript` · `OCI Distribution` · `Harbor REST v2.0` · `MCP` · `Apache-2.0`
 
@@ -98,22 +96,12 @@
 
 #### [BeaconTODO — 本地优先桌面待办](https://github.com/LeavingRain/BeaconTODO)
 
-Tauri 2 + Rust + React 跨平台桌面应用：**领域核心与桌面外壳分层解耦**（核心 crate 不依赖 Tauri），11 个集成测试跑在内存 SQLite 上，守护「拖拽只改排序」「删除幂等」「备份轮转」等易回归规则；主安装包 **1.96 MB**，零账号、零网络请求。
-
 > 三种视图（列表/日历/状态看板）· 无边框置顶悬浮窗 · 中英双语 · Windows + macOS 双平台 CI
 
 `Tauri 2` · `Rust` · `React 18 + TypeScript` · `SQLite` · `Apache-2.0`
 
 <br clear="left"/>
 
----
-
-### 📊 一些数字
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LeavingRain&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeavingRain&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Top Languages">
-</p>
 
 ---
 
