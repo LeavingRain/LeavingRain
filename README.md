@@ -11,8 +11,6 @@
 > 把「在一台机器上跑起来」和「在一百台机器上跑得一模一样」之间的那段距离，当作自己的专业——那段距离里装的东西，叫自动化。
 
 - 🔧 **日常** —— K8s 集群运维、PVE/Ceph 超融合基础设施、Ansible 批量编排、CI/CD 流水线搭建、监控告警体系落地
-- 📦 **开源** —— 维护 [IMREPO](https://github.com/LeavingRain/dbx-plugin-imrepo)（DBX 官方商店上架的镜像仓库插件）与 [BeaconTODO](https://github.com/LeavingRain/BeaconTODO)（本地优先桌面待办）
-- 🎯 **方向** —— 云原生 / 平台工程 / SRE 实践 / 信创国产化落地
 - 💬 **信条** —— 能写成代码的，就不要手敲第二遍
 
 ---
@@ -107,13 +105,6 @@ Tauri 2 + Rust + React 跨平台桌面应用：**领域核心与桌面外壳分�
 `Tauri 2` · `Rust` · `React 18 + TypeScript` · `SQLite` · `Apache-2.0`
 
 <br clear="left"/>
-
----
-
-### 📈 正在专注（2026）
-
-- **深耕** —— K8s 高级编排与故障自愈、Ansible 自动化编排
-- **沉淀** —— 把可观测性体系与 CI/CD 流水线整理为可复用模板
 
 ---
 
