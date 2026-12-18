@@ -77,7 +77,7 @@
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=BeaconTODO&theme=transparent&hide_border=true" alt="BeaconTODO">
 </a>
 
-</br>
+<br>
 
 ### Contributing
 
