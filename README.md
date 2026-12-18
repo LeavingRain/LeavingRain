@@ -65,22 +65,22 @@
 
 ---
 
-### Contributing
-
-- [Viva](https://github.com/vivaui/viva)
-- [Motty](https://github.com/t8y2/motty)
-
 ### 📦 Projects
 
 #### [IMREPO — Image Registry Studio](https://github.com/LeavingRain/dbx-plugin-imrepo)
 
 `Go` · `JavaScript` · `OCI Distribution` · `Harbor REST v2.0` · `MCP` · `Apache-2.0`
 
-<br clear="right"/>
+<!-- <br clear="right"/>
 
 <a href="https://github.com/LeavingRain/BeaconTODO">
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=BeaconTODO&theme=transparent&hide_border=true" alt="BeaconTODO">
-</a>
+</a> -->
+
+### Contributing
+
+- [Viva](https://github.com/vivaui/viva)
+- [Motty](https://github.com/t8y2/motty)
 
 ---
 
