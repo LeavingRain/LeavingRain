@@ -1,23 +1,16 @@
-<h1 align="center">临行雨 · LeavingRain</h1>
-
-<p align="center">
-  <b>DevOps Engineer</b> · 容器化交付 · 自动化运维 · 可观测性建设
-</p>
+<h1 align="left">临行雨 · LeavingRain</h1>
 
 ---
 
-### 👋 关于我
+### 👋 About me
 
-> 把「在一台机器上跑起来」和「在一百台机器上跑得一模一样」之间的那段距离，当作自己的专业——那段距离里装的东西，叫自动化。
-
-- 🔧 **日常** —— K8s 集群运维、PVE/Ceph 超融合基础设施、Ansible 批量编排、CI/CD 流水线搭建、监控告警体系落地
-- 💬 **信条** —— 能写成代码的，就不要手敲第二遍
-
+- **Daily** -- K8s cluster、PVE/Ceph、Ansible、CI/CD、Monitor & Alert.
+- **Doing** -- Contributing to some ~~funny/intersted~~ projects.
 ---
 
-### 🛠 技术栈
+### 🛠 Tech Stacks
 
-**容器与编排**
+**Containers**
 
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
@@ -27,7 +20,7 @@
   <img src="https://img.shields.io/badge/Containerd-575757?style=for-the-badge&logo=containerd&logoColor=white" alt="Containerd">
 </p>
 
-**自动化与 CI/CD**
+**Automation & CI/CD**
 
 <p>
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
@@ -37,7 +30,7 @@
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell">
 </p>
 
-**可观测性与日志**
+**Observability & Logging**
 
 <p>
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus">
@@ -47,7 +40,7 @@
   <img src="https://img.shields.io/badge/Categraf-00A870?style=flat-square" alt="Categraf">
 </p>
 
-**数据库与中间件**
+**DB etc.**
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
@@ -58,7 +51,7 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-**系统与基础设施**
+**OS & Infra**
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
@@ -68,25 +61,15 @@
   <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim">
 </p>
 
-**信创国产化** —— GaussDB · 达梦 DM · Kingbase · GBase · 麒麟 OS · UOS · openEuler
+**Others** —— GaussDB · DM · Kingbase · GBase · Kylin OS · UOS · openEuler
 
 ---
 
-### 📦 精选项目
-
-<a href="https://github.com/LeavingRain/dbx-plugin-imrepo">
-  <img align="right" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=dbx-plugin-imrepo&theme=transparent&hide_border=true" alt="IMREPO">
-</a>
+### 📦 Projects
 
 #### [IMREPO — Image Registry Studio](https://github.com/LeavingRain/dbx-plugin-imrepo)
 
-在同一个工作台里浏览、管理与体检容器镜像仓库。基于 **OCI Distribution 标准**实现，兼容 Harbor、Docker Registry v2、Docker Hub、GHCR、ACR、TCR、ECR 等 **11 类仓库**与 **7 种认证方式**。
-
-覆盖仓库导航、**镜像层逐层解析**、Tag 重命名与删除、**Trivy CVE 分级与阈值判定**、**孤立制品安全清理**、多架构镜像展示、仓库资产总览图表；并基于 **MCP 协议**把仓库操作开放给 AI 助手，写操作逐次确认。
-
-> 已上架 DBX 官方商店
-
-`Go` · `原生 JavaScript` · `OCI Distribution` · `Harbor REST v2.0` · `MCP` · `Apache-2.0`
+`Go` · `JavaScript` · `OCI Distribution` · `Harbor REST v2.0` · `MCP` · `Apache-2.0`
 
 <br clear="right"/>
 
@@ -94,15 +77,12 @@
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=BeaconTODO&theme=transparent&hide_border=true" alt="BeaconTODO">
 </a>
 
-#### [BeaconTODO — 本地优先桌面待办](https://github.com/LeavingRain/BeaconTODO)
+### Contributing
 
-> 三种视图（列表/日历/状态看板）· 无边框置顶悬浮窗 · 中英双语 · Windows + macOS 双平台 CI
-
-`Tauri 2` · `Rust` · `React 18 + TypeScript` · `SQLite` · `Apache-2.0`
-
-<br clear="left"/>
+- [Viva](https://github.com/vivaui/viva)
+- [Motty](https://github.com/t8y2/motty)
 
 
 ---
 
-<p align="center"><sub><i>临行雨，LeavingRain —— 云在青天水在瓶。</i></sub></p>
+<p align="center"><sub><i>临行雨 · LeavingRain —— 云在青天水在瓶。</i></sub></p>
