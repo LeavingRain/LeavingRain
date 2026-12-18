@@ -65,6 +65,11 @@
 
 ---
 
+### Contributing
+
+- [Viva](https://github.com/vivaui/viva)
+- [Motty](https://github.com/t8y2/motty)
+
 ### 📦 Projects
 
 #### [IMREPO — Image Registry Studio](https://github.com/LeavingRain/dbx-plugin-imrepo)
@@ -76,14 +81,6 @@
 <a href="https://github.com/LeavingRain/BeaconTODO">
   <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=BeaconTODO&theme=transparent&hide_border=true" alt="BeaconTODO">
 </a>
-
-<br>
-
-### Contributing
-
-- [Viva](https://github.com/vivaui/viva)
-- [Motty](https://github.com/t8y2/motty)
-
 
 ---
 
