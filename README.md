@@ -103,9 +103,9 @@
 
 ### 🤝 Contributing
 
-- [**Viva**](https://github.com/vivaui/viva) \<a href="https://github.com/vivaui/viva">\<img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — A Go-first, GPU-native desktop framework. No WebView, no bundled runtime.
+- [**Viva**](https://github.com/vivaui/viva) <a href="https://github.com/vivaui/viva"> <img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — A Go-first, GPU-native desktop framework. No WebView, no bundled runtime.
      `Go` · `Apache-2.0`
-- [**Motty**](https://github.com/t8y2/motty) \<a href="https://github.com/t8y2/motty">\<img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — SSH, SFTP, port forwarding, VNC/RDP, AI assistant & MCP in one native window, built on Viva, no webview.
+- [**Motty**](https://github.com/t8y2/motty) <a href="https://github.com/t8y2/motty"> <img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — SSH, SFTP, port forwarding, VNC/RDP, AI assistant & MCP in one native window, built on Viva, no webview.
      `Go` · `Apache-2.0`
 
 ---
