@@ -1,11 +1,16 @@
-<h1 align="left">临行雨 · LeavingRain</h1>
+<h1 align="center">临行雨 · LeavingRain</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=DevOps+Engineer;K8s+%C2%B7+Cloud+%C2%B7+Ansible+%C2%B7+CI%2FCD+%C2%B7+Monitor+%26+Alert;LeavingRain+%E2%80%94+rain+before+the+journey" alt="LeavingRain">
+</p>
 
 ---
 
 ### 👋 About me
 
-- **Daily** -- K8s cluster、PVE/Ceph、Ansible、CI/CD、Monitor & Alert.
-- **Doing** -- Contributing to some ~~funny/intersted~~ projects.
+- **Daily** — K8s cluster · Cloud · Ansible · CI/CD · Monitor & Alert
+- **Doing** — Contributing to some ~~funny or interesting~~ projects.
+
 ---
 
 ### 🛠 Tech Stacks
@@ -36,8 +41,8 @@
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus">
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
   <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
-  <img src="https://img.shields.io/badge/N9E_夜莺-00A870?style=flat-square" alt="N9E">
-  <img src="https://img.shields.io/badge/Categraf-00A870?style=flat-square" alt="Categraf">
+  <img src="https://img.shields.io/badge/N9E_%E5%A4%9C%E8%8E%BA-00A870?style=for-the-badge" alt="N9E">
+  <img src="https://img.shields.io/badge/Categraf-00A870?style=for-the-badge" alt="Categraf">
 </p>
 
 **DB etc.**
@@ -69,18 +74,31 @@
 
 #### [IMREPO — Image Registry Studio](https://github.com/LeavingRain/dbx-plugin-imrepo)
 
+> Browse, manage and health-check OCI / Harbor image registries in one workbench.
+
+- 基于 **OCI Distribution** 标准实现，一套代码兼容 Harbor、Docker Registry v2、GHCR、ACR、TCR、ECR 等 **11 类仓库**、**7 种认证方式**
+- 镜像层逐层解析、Trivy CVE 分级与阈值判定、孤立制品安全清理、多架构展示、仓库资产总览
+- 基于 **MCP 协议**把仓库操作开放给 AI 助手，写操作逐次确认；已上架 **DBX 官方商店**
+
 `Go` · `JavaScript` · `OCI Distribution` · `Harbor REST v2.0` · `MCP` · `Apache-2.0`
 
-<!-- <br clear="right"/>
+---
 
-<a href="https://github.com/LeavingRain/BeaconTODO">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=LeavingRain&repo=BeaconTODO&theme=transparent&hide_border=true" alt="BeaconTODO">
-</a> -->
+### 🤝 Contributing
 
-### Contributing
+- [**Viva**](https://github.com/vivaui/viva) <a href="https://github.com/vivaui/viva"><img src="https://img.shields.io/github/stars/vivaui/viva?style=social" alt="GitHub stars" height="16"></a> — A Go-first, GPU-native desktop framework. No WebView, no bundled runtime.
+     `Go` · `Apache-2.0`
+- [**Motty**](https://github.com/t8y2/motty) <a href="https://github.com/t8y2/motty"><img src="https://img.shields.io/github/stars/t8y2/motty?style=social" alt="GitHub stars" height="16"></a> — SSH, SFTP, port forwarding, VNC/RDP, AI assistant & MCP in one native window, built on Viva, no webview.
+     `Go` · `Apache-2.0`
 
-- [Viva](https://github.com/vivaui/viva)
-- [Motty](https://github.com/t8y2/motty)
+---
+
+### 📊 Some numbers
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LeavingRain&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeavingRain&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Top Languages">
+</p>
 
 ---
 
