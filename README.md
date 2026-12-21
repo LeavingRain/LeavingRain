@@ -22,6 +22,7 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm">
   <img src="https://img.shields.io/badge/Harbor-60B932?style=for-the-badge&logo=harbor&logoColor=white" alt="Harbor">
+  <img src="https://img.shields.io/badge/Zot-60B932?style=for-the-badge&logo=zot&logoColor=white" alt="Zot">
   <img src="https://img.shields.io/badge/Containerd-575757?style=for-the-badge&logo=containerd&logoColor=white" alt="Containerd">
 </p>
 
@@ -30,6 +31,7 @@
 <p>
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
+  <img src="https://img.shields.io/badge/ArgoCD-D24939?style=for-the-badge&logo=argocd&logoColor=white" alt="ArgoCD">
   <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell">
@@ -43,6 +45,9 @@
   <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch">
   <img src="https://img.shields.io/badge/N9E_%E5%A4%9C%E8%8E%BA-00A870?style=for-the-badge" alt="N9E">
   <img src="https://img.shields.io/badge/Categraf-00A870?style=for-the-badge" alt="Categraf">
+  <img src="https://img.shields.io/badge/Fluent_Bit-00A870?style=for-the-badge&logo=fluent-bit&logoColor=white" alt="FluentBit">
+  <img src="https://img.shields.io/badge/Loki-00A870?style=for-the-badge&logo=loki&logoColor=white" alt="Loki">
+  <img src="https://img.shields.io/badge/VictoriaLogs-003B57?style=for-the-badge&logo=victorialogs&logoColor=white" alt="VictoriaLogs">
 </p>
 
 **DB etc.**
@@ -54,6 +59,7 @@
   <img src="https://img.shields.io/badge/RocketMQ-D77310?style=for-the-badge&logo=apacherocketmq&logoColor=white" alt="RocketMQ">
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/VictoriaMetrics-003B57?style=for-the-badge&logo=victoriametrics&logoColor=white" alt="VictoriaMetrics">
 </p>
 
 **OS & Infra**
