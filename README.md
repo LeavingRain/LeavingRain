@@ -30,7 +30,7 @@
   <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Shell" width="34" height="34">
   <img src="https://cdn.simpleicons.org/prometheus/E6522C" alt="Prometheus" width="34" height="34">
   <img src="https://cdn.simpleicons.org/grafana/F46800" alt="Grafana" width="34" height="34">
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/aws.svg" alt="Zabbix" width="34" height="34">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/zabbix.svg" alt="Zabbix" width="34" height="34">
   <img src="https://cdn.simpleicons.org/elasticsearch/005571" alt="Elasticsearch" width="34" height="34">
   <img src="https://cdn.simpleicons.org/fluentbit/49BDA5" alt="FluentBit" width="34" height="34">
   <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" width="34" height="34">
